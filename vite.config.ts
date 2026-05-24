@@ -12,4 +12,8 @@ export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
   },
+
+  vite:{
+    base: "/site-fleuriste-2/",
+  },
 });

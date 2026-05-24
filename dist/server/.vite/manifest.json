@@ -1,0 +1,127 @@
+{
+  "%23tanstack-start-plugin-adapters": {
+    "file": "assets/__23tanstack-start-plugin-adapters-Cwee5PKy.js",
+    "name": "__23tanstack-start-plugin-adapters",
+    "src": "%23tanstack-start-plugin-adapters",
+    "isDynamicEntry": true
+  },
+  "C:/Users/AMADOU/Desktop/site-fleuriste-2/src/styles.css": {
+    "file": "assets/styles-vsFkpgKg.css",
+    "src": "C:/Users/AMADOU/Desktop/site-fleuriste-2/src/styles.css"
+  },
+  "_server-CN35ibdA.js": {
+    "file": "assets/server-CN35ibdA.js",
+    "name": "server",
+    "isDynamicEntry": true,
+    "dynamicImports": [
+      "tanstack-start-manifest:v",
+      "src/router.tsx",
+      "src/start.ts",
+      "%23tanstack-start-plugin-adapters"
+    ]
+  },
+  "_worker-entry-z5KY7s5i.js": {
+    "file": "assets/worker-entry-z5KY7s5i.js",
+    "name": "worker-entry",
+    "dynamicImports": [
+      "_server-CN35ibdA.js"
+    ]
+  },
+  "src/assets/gallery-deuil.jpg": {
+    "file": "assets/gallery-deuil-ePnb-Gcs.jpg",
+    "src": "src/assets/gallery-deuil.jpg"
+  },
+  "src/assets/gallery-hands.jpg": {
+    "file": "assets/gallery-hands-2ORApSnk.jpg",
+    "src": "src/assets/gallery-hands.jpg"
+  },
+  "src/assets/gallery-lavender.jpg": {
+    "file": "assets/gallery-lavender-D6LuYtGR.jpg",
+    "src": "src/assets/gallery-lavender.jpg"
+  },
+  "src/assets/gallery-mixed.jpg": {
+    "file": "assets/gallery-mixed-BBx0bzP4.jpg",
+    "src": "src/assets/gallery-mixed.jpg"
+  },
+  "src/assets/gallery-plants.jpg": {
+    "file": "assets/gallery-plants-Hs3AtLJu.jpg",
+    "src": "src/assets/gallery-plants.jpg"
+  },
+  "src/assets/gallery-shop.jpg": {
+    "file": "assets/gallery-shop-CjnI6z3z.jpg",
+    "src": "src/assets/gallery-shop.jpg"
+  },
+  "src/assets/gallery-wedding.jpg": {
+    "file": "assets/gallery-wedding-Dn9O9vdc.jpg",
+    "src": "src/assets/gallery-wedding.jpg"
+  },
+  "src/assets/hero-bouquet.jpg": {
+    "file": "assets/hero-bouquet-DHKIOh5f.jpg",
+    "src": "src/assets/hero-bouquet.jpg"
+  },
+  "src/assets/why-us.jpg": {
+    "file": "assets/why-us-DevhYgl6.jpg",
+    "src": "src/assets/why-us.jpg"
+  },
+  "src/router.tsx": {
+    "file": "assets/router-D3rD_4-p.js",
+    "name": "router",
+    "src": "src/router.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-CN35ibdA.js"
+    ],
+    "dynamicImports": [
+      "src/routes/index.tsx?tsr-split=component"
+    ],
+    "assets": [
+      "assets/styles-vsFkpgKg.css"
+    ]
+  },
+  "src/routes/index.tsx?tsr-split=component": {
+    "file": "assets/index-DHsOypKn.js",
+    "name": "index",
+    "src": "src/routes/index.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-CN35ibdA.js",
+      "src/router.tsx"
+    ],
+    "assets": [
+      "assets/hero-bouquet-DHKIOh5f.jpg",
+      "assets/why-us-DevhYgl6.jpg",
+      "assets/gallery-wedding-Dn9O9vdc.jpg",
+      "assets/gallery-lavender-D6LuYtGR.jpg",
+      "assets/gallery-shop-CjnI6z3z.jpg",
+      "assets/gallery-hands-2ORApSnk.jpg",
+      "assets/gallery-deuil-ePnb-Gcs.jpg",
+      "assets/gallery-plants-Hs3AtLJu.jpg",
+      "assets/gallery-mixed-BBx0bzP4.jpg"
+    ]
+  },
+  "src/start.ts": {
+    "file": "assets/start-N-nzyu8u.js",
+    "name": "start",
+    "src": "src/start.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-z5KY7s5i.js",
+      "_server-CN35ibdA.js"
+    ]
+  },
+  "tanstack-start-manifest:v": {
+    "file": "assets/_tanstack-start-manifest_v-5w3Ff2DA.js",
+    "name": "_tanstack-start-manifest_v",
+    "src": "tanstack-start-manifest:v",
+    "isDynamicEntry": true
+  },
+  "virtual:cloudflare/worker-entry": {
+    "file": "index.js",
+    "name": "index",
+    "src": "virtual:cloudflare/worker-entry",
+    "isEntry": true,
+    "imports": [
+      "_worker-entry-z5KY7s5i.js"
+    ]
+  }
+}
